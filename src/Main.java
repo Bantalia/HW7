@@ -37,25 +37,20 @@ public class Main {
         int days;
         if (deliveryDistance <= 20) {
             days = 1;
-            {
-                System.out.println("Потребуется дней: " + days);
-            }
+            System.out.println("Потребуется дней: " + days);
+
         } else if (deliveryDistance > 20 && deliveryDistance <= 60) {
             days = 2;
-            {
-                System.out.println("Потребуется дней: " + days);
-            }
+            System.out.println("Потребуется дней: " + days);
         } else if (deliveryDistance > 60 && deliveryDistance <= 100) {
             days = 3;
-            {
-                System.out.println("Потребуется дней: " + days);
-            }
+            System.out.println("Потребуется дней: " + days);
         } else {
             System.out.println("Доставки нет!");
         }
         //Задача 5
         System.out.println("Задача 5");
-        int monthNumber = 14;
+        int monthNumber = 12;
         switch (monthNumber) {
             case 1:
                 System.out.println("Январь - принадлежит к сезону Зима");
